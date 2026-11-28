@@ -6,16 +6,15 @@
 
 La División SWAT tendrá prioridad táctica obligatoria en los siguientes procedimientos y escenarios:
 
-1. **Secuestro de oficiales** de la SAPD.
-2. **Secuestros a miembros federales** (FIB).
-3. **Secuestro de civiles**.
-4. **Toma de rehenes**.
-5. **Sujetos atrincherados**.
-6. **Posiciones fortificadas**.
-7. **Negociaciones de alto riesgo**.
-8. **Robos de alta complejidad**.
-9. **Procedimientos determinados como prioritarios** por la alta jerarquía.
-10. **Procedimientos Pactados**.
+1. **Secuestro de oficiales** de la LSPD.
+2. **Secuestro de civiles**.
+3. **Toma de rehenes**.
+4. **Sujetos atrincherados**.
+5. **Posiciones fortificadas**.
+6. **Negociaciones de alto riesgo**.
+7. **Robos de alta complejidad**.
+8. **Procedimientos determinados como prioritarios** por la alta jerarquía.
+9. **Procedimientos Pactados**.
 
 ---
 
