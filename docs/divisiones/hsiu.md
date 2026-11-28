@@ -9,7 +9,7 @@
 ### 🪪 Requisitos y Operaciones Básicas
 
 - **Art. 1 — Licencia y Certificado:** `[OBLIGATORIO]` Se requiere licencia y certificación vigente para operar la unidad de interceptación.
-- **Art. 2 — Autorización de Mando:** `[OBLIGATORIO]` Requiere autorización previa del Oficial al Mando (**H-50**) antes de cada despliegue.
+- **Art. 2 — Autorización de Mando:** `[OBLIGATORIO]` Requiere autorización previa del algún instructor HSUI o alto  (**MANDO**) antes de cada despliegue.
 - **Art. 3 — Responsabilidad Operativa:** El oficial asume la **completa responsabilidad legal y administrativa** por el uso inadecuado de la unidad.
 - **Art. 4 — Uniforme Reglamentario:** Uso obligatorio del uniforme institucional asignado a la rama HSIU desde la apertura de registro.
 - **Art. 5 — Registro Obligatorio:** Es obligatorio registrar el inicio y término del patrullaje en el sistema HSIU de forma **instantánea**.
