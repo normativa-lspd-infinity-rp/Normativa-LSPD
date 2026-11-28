@@ -25,10 +25,9 @@ El uso de armamento y equipo reglamentario por parte del personal de LSPD y divi
 
 ## 🛡️ Equipamiento General para Patrullaje
 
-- **Chalecos antibalas:** 3 chalecos al 100% (**1 puesto** y **2 en el inventario**).
+- **Chalecos antibalas:** 3 chalecos (**1 puesto** y **2 en el inventario**).
 - **Taser:** 1 unidad.
 - **Porra:** 1 unidad.
-- **Tablet Policial:** 1 unidad.
 - **Arma de Bajo Calibre:** 1 unidad.
 - **Munición:** 250 balas de Bajo Calibre.
 
@@ -37,25 +36,3 @@ El uso de armamento y equipo reglamentario por parte del personal de LSPD y divi
 
 !!! danger "Control de Dotación Reglamentaria"
     Exceder la dotación autorizada, portar armamento o munición fuera de lo permitido o utilizar equipo no asignado para el servicio constituye una falta disciplinaria.
-
----
-
-## 🎯 Armamentos Exclusivos SWAT
-
-### SWAT Recruit
-- **Bajo Calibre:** Ranger, Phoenix, Titan 21.
-- **Medio Calibre:** Midas Titan.
-- **Alto Calibre:** RED DRAG ARP.
-
-### SWAT Tactical Operator
-- **Bajo Calibre:** Titan 41, Falcon.
-- **Medio Calibre:** Titan Beam Switch.
-- **Alto Calibre:** BLACK ARP.
-
-### SWAT Elite Operator
-- **Bajo Calibre:** Hunter.
-- **Medio Calibre:** Vector.
-- **Alto Calibre:** RED DRAG M4A1.
-
-!!! danger "Portación Exclusiva de División"
-    El armamento exclusivo de **SWAT** está reservado únicamente para los operadores asignados a dicha división y según su jerarquía operativa. Portarlo o emplearlo sin pertenecer a la unidad o fuera del rango correspondiente será motivo de sanción.
