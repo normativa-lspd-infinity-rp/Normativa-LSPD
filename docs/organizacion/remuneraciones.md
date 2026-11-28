@@ -33,19 +33,19 @@ El Sistema de Remuneraciones de LSPD busca reconocer y compensar el trabajo oper
 ### Pago Pasivo
 - **Mecanismo:** Pago automático periódico recibido en servicio mientras se realizan patrullajes o labores en operativos activos fuera de la comisaría.
 
-### Bono Inicial
-- **Monto:** $20.000 *(pago único)*
-- Otorgado a los nuevos miembros al incorporarse a las filas de SAPD.
+### Bono de Bienvenida (Inicial)
+- **Monto:** $5.000 *(pago único)*
+- Otorgado a los nuevos miembros al incorporarse a las filas de LSPD.
 
-### Bonos Fijos por Reunión e Incentivo Administrativo
-Sumado al pago de horas, se asigna un bono fijo adicional en reconocimiento a las tareas administrativas, de coordinación y asistencia a reuniones.
+### Bonos por Horas Trabajadas e Incentivo Administrativo
+Sumado al pago base de horas, se asigna un bono adicional **calculado de forma proporcional a la cantidad de horas realizadas**, en reconocimiento a las tareas administrativas, de coordinación y asistencia a reuniones.
 
 **Condiciones obligatorias para el cobro:**
 1. Cumplir con el mínimo de 5 horas semanales de servicio.
 2. Asistir obligatoriamente a la reunión correspondiente.
 
 !!! info "Aplicación del Bono"
-    *Este bono solo aplica a Dirección y rangos desde Sargento I en adelante.*
+    *Este bono es proporcional a las horas acumuladas y solo aplica a Dirección y rangos desde PO-I en adelante.*
 
 !!! danger "Incumplimiento de Requisitos"
     En caso de no cumplir con las horas requeridas o no asistir a la reunión correspondiente, el bono de incentivo no será pagado.
