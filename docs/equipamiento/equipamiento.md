@@ -6,12 +6,11 @@ El uso de armamento y equipo reglamentario por parte del personal de LSPD y divi
 
 ## ⚡ Uso del Taser
 
-- **Contexto Operativo:** El taser se utiliza únicamente en procedimientos de persecución a pie, en controles de identidad cuando el sospechoso huye y en situaciones similares donde sea necesario neutralizar a una persona sin causar daño letal.
-- **Condición de Distancia:** Este dispositivo debe utilizarse únicamente cuando exista una distancia considerable con el objetivo, impidiendo una reducción física inmediata.
-- **Tiempo Mínimo de Persecución:** Para poder hacer uso del taser, la persecución a pie debe haber durado al menos **2 minutos**.
+- **Contexto Operativo:** El taser se utiliza en casos en los que se requiera, en disturbios o cuando el individuo se niegue a detenerse, así como en situaciones similares donde sea necesario neutralizar a una persona sin causar daño letal.
+- **Condición de Distancia:** Este dispositivo debe utilizarse preferentemente cuando exista una distancia prudente con el objetivo que permita neutralizarlo de forma segura y eficaz.
 
 !!! danger "Restricción de Uso del Taser"
-    Queda estrictamente prohibido utilizar el taser sin cumplir el tiempo mínimo de **2 minutos** de persecución a pie, a corta distancia cuando sea posible una reducción física o en situaciones que no correspondan a una neutralización no letal justificada.
+    Queda estrictamente prohibido utilizar el taser en situaciones que no correspondan a una neutralización no letal justificada o fuera de los casos permitidos por el protocolo.
 
 ---
 
