@@ -16,15 +16,10 @@ El Sistema de Remuneraciones de LSPD busca reconocer y compensar el trabajo oper
 
 ## 💰 Tarifas Horarias y Producción
 
-### Tarifas Generales y Diurnas
 - **Bono de Producción Standard:** $5.500 / hora.
 
 !!! info "Registro de Horas"
     Contabiliza horas activas de servicio operativo efectivo y labores relacionadas con la institución, registradas en la planilla interna por Dirección.
-
-### Tarifas Horarias Nocturnas (Horario de 22:00 a 03:59)
-- **Turno Nocturno:** $6.500 / hora
-- **Mando Nocturno:** $8.000 / hora *(Máximo 2 horas por jornada)*
 
 ---
 
