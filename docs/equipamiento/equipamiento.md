@@ -1,4 +1,4 @@
-# 3.3 Armamento y Equipamiento
+# 3.2 Armamento y Equipamiento
 
 El uso de armamento y equipo reglamentario por parte del personal de LSPD y divisiones especiales debe ajustarse estrictamente a los protocolos operativos, criterios de proporcionalidad y dotaciones autorizadas.
 
