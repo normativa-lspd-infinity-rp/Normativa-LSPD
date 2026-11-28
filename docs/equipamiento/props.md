@@ -1,4 +1,4 @@
-# 3.2 Props y Uso Operativo
+# 3.3 Props y Uso Operativo
 
 !!! danger "🚫 Prohibición Absoluta: Escalada y Accesos con Props"
     Queda **estrictamente prohibido** utilizar conos, barreras o cualquier tipo de prop táctico para trepar, escalar o acceder a zonas elevadas, techos, estructuras de yates, puntos ciegos o perímetros en Zonas de Riesgo (ZR). El uso de props con este fin se considerará una infracción grave a las normativas de rol y derivará en sanción disciplinaria.
