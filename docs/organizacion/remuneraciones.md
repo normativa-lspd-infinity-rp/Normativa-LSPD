@@ -14,15 +14,6 @@ El Sistema de Remuneraciones de LSPD busca reconocer y compensar el trabajo oper
 
 ---
 
-## 💰 Tarifas Horarias y Producción
-
-- **Bono de Producción Standard:** $5.500 / hora.
-
-!!! info "Registro de Horas"
-    Contabiliza horas activas de servicio operativo efectivo y labores relacionadas con la institución, registradas en la planilla interna por Dirección.
-
----
-
 ## 🎁 Bonos Adicionales e Incentivos
 
 ### Pago Pasivo
