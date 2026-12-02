@@ -18,16 +18,16 @@ Las disposiciones de esta normativa son aplicables a todos los miembros de SWAT,
 ### Artículo 2: Finalidad de la División
 SWAT tiene como finalidad intervenir en situaciones que, por su peligrosidad, complejidad o nivel de amenaza, requieran personal especializado, equipamiento táctico avanzado y una estructura de mando específica.
 
-Su actuación estará orientada a recuperar el control de la situación, proteger la vida, reducir riesgos y apoyar activamente al resto del SAPD.
+Su actuación estará orientada a recuperar el control de la situación, proteger la vida, reducir riesgos y apoyar activamente al resto de la LSPD.
 
 ### Artículo 3: Principios de Actuación
 Todo integrante de SWAT deberá regir su conducta bajo los siguientes principios fundamentales:
-- **Legalidad:** Cumplimiento estricto de la normativa general del SAPD y de las órdenes legítimas.
+- **Legalidad:** Cumplimiento estricto de la normativa general de la LSPD y de las órdenes legítimas.
 - **Disciplina:** Respeto absoluto a la cadena de mando, las funciones asignadas y los protocolos vigentes.
 - **Proporcionalidad:** Utilización de la fuerza y los recursos adecuados al nivel real de amenaza.
 - **Preservación de la vida:** Prioridad absoluta sobre la seguridad de rehenes, civiles, oficiales y operadores.
 - **Unidad de mando:** Reconocimiento de una autoridad táctica claramente identificada.
-- **Coordinación:** Cooperación efectiva con las demás unidades y divisiones del SAPD.
+- **Coordinación:** Cooperación efectiva con las demás unidades y divisiones de la LSPD.
 - **Criterio táctico:** Evaluación constante del entorno, la información disponible y las consecuencias de cada decisión.
 - **Responsabilidad:** Obligación de justificar y registrar las actuaciones operativas relevantes.
 
